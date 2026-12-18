@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Abhinay Bhuvanesh — Full-Stack Developer</title>
+<desc id="desc">A dark graphite futuristic hero with electric-blue orbital geometry and developer identity.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07090e"/><stop offset=".55" stop-color="#101827"/><stop offset="1" stop-color="#090b12"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#64748b"/><stop offset=".48" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#2563eb" stop-opacity=".30"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#64748b" stroke-opacity=".12" stroke-width="1"/></pattern>
+  <style>
+    .orbit{transform-origin:930px 188px;animation:spin 24s linear infinite}
+    .orbit2{transform-origin:930px 188px;animation:spin 32s linear infinite reverse}
+    .pulse{animation:pulse 4s ease-in-out infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+  </style>
+</defs>
+<rect width="1200" height="390" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="22" fill="url(#grid)"/>
+<circle cx="930" cy="188" r="220" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 325 Q270 245 470 335 T900 300 T1200 280" fill="none" stroke="#3b82f6" stroke-opacity=".22" stroke-width="1.5"/>
+<g fill="none" stroke="url(#edge)" stroke-width="1.5">
+  <ellipse class="orbit" cx="930" cy="188" rx="220" ry="76" transform="rotate(-28 930 188)" opacity=".9"/>
+  <ellipse class="orbit2" cx="930" cy="188" rx="185" ry="112" transform="rotate(48 930 188)" opacity=".65"/>
+  <ellipse cx="930" cy="188" rx="145" ry="145" opacity=".25"/>
+</g>
+<g class="pulse">
+  <path d="M930 100 L1004 143 L1004 229 L930 272 L856 229 L856 143Z" fill="#111c31" stroke="#60a5fa" stroke-opacity=".8"/>
+  <path d="M930 100V186L1004 143M930 186L856 143M930 186V272M930 186L1004 229M930 186L856 229" fill="none" stroke="#60a5fa" stroke-opacity=".55"/>
+  <path d="M930 100L1004 143L930 186L856 143Z" fill="#3b82f6" fill-opacity=".10"/>
+</g>
+<g fill="#bfdbfe"><circle cx="748" cy="112" r="3"/><circle cx="1112" cy="222" r="4"/><circle cx="1017" cy="48" r="2"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="72" y="72" fill="#93c5fd" font-size="13" letter-spacing="4">PORTFOLIO / 2026</text>
+  <text x="68" y="160" fill="#f8fafc" font-size="48" font-weight="700" letter-spacing="-1.8">ABHINAY</text>
+  <text x="68" y="215" fill="#f8fafc" font-size="48" font-weight="700" letter-spacing="-1.8">BHUVANESH<span fill="#3b82f6">.</span></text>
+  <text x="72" y="260" fill="#cbd5e1" font-size="18" letter-spacing="2">FULL-STACK DEVELOPER</text>
+  <path d="M72 286H340" stroke="url(#edge)" stroke-width="2"/>
+  <text x="72" y="321" fill="#94a3b8" font-size="14">JAVA  /  MERN  /  CLOUD</text>
+  <text x="72" y="350" fill="#64748b" font-size="11" letter-spacing="2">BUILD · LEARN · SHIP</text>
+</g>
+</svg>
