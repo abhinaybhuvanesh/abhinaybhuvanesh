@@ -1,10 +1,14 @@
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&height=230&color=0:0F172A,60:0F766E,100:14B8A6&text=Abhinay%20Bhuvanesh&fontColor=FFFFFF&fontSize=46&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Java%20%C2%B7%20MERN%20%C2%B7%20Cloud&descAlignY=64&descSize=18&animation=fadeIn" alt="Abhinay Bhuvanesh, Full-Stack Developer"/>
+
+</div>
+
 <table>
 <tr>
 <td width="60%" valign="top">
 
-# Abhinay Bhuvanesh
-
-### Full-Stack Developer
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" align="center" alt="Wave"/> Hello, I'm Abhinay
 
 Computer Science undergraduate at **KL University**, building scalable, production-ready web applications, from responsive interfaces and REST APIs to authentication, databases, and deployment.
 
@@ -12,7 +16,9 @@ Computer Science undergraduate at **KL University**, building scalable, producti
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=14B8A6&width=460&height=35&lines=Building+full-stack+web+applications;React+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB;Strengthening+Java+%26+DSA;Exploring+system+design+and+cloud" alt="Typing animation"/>
 </a>
 
-[LinkedIn](https://linkedin.com/in/abhinaybhuvanesh) &nbsp;·&nbsp; [Email](mailto:abhinaybhuvanesh01@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/abhinaybhuvanesh)
+<a href="https://linkedin.com/in/abhinaybhuvanesh"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=14B8A6" alt="LinkedIn"/></a>
+<a href="mailto:abhinaybhuvanesh01@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=14B8A6" alt="Email"/></a>
+<a href="https://github.com/abhinaybhuvanesh"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=14B8A6" alt="GitHub"/></a>
 
 </td>
 <td width="40%" align="center" valign="middle">
@@ -25,26 +31,38 @@ Computer Science undergraduate at **KL University**, building scalable, producti
 
 <br>
 
-## About
-
-```js
-const abhinay = {
-  role: "Full-Stack Developer",
-  education: "Computer Science Undergraduate, KL University",
-  languages: ["Java", "C", "JavaScript"],
-  currentFocus: "Java and Data Structures & Algorithms",
-  building: "Full-Stack Applications",
-  learning: ["Backend Engineering", "System Design"],
-  exploring: ["Cloud", "Deployment"],
-  contact: "abhinaybhuvanesh01@gmail.com",
-};
-```
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="30" align="center" alt="Laptop"/> About
 
 I enjoy developing full-stack applications, designing responsive interfaces, building REST APIs, implementing authentication systems, working with databases, and deploying applications. Currently strengthening my Java and Data Structures & Algorithms skills while exploring backend engineering, system design, and cloud technologies.
 
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="48" alt="Focus"/><br>
+<b>Current focus</b><br>
+<sub>Java &amp; DSA</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="48" alt="Building"/><br>
+<b>Building</b><br>
+<sub>Full-Stack Applications</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="48" alt="Learning"/><br>
+<b>Learning</b><br>
+<sub>Backend &amp; System Design</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="48" alt="Exploring"/><br>
+<b>Exploring</b><br>
+<sub>Cloud &amp; Deployment</sub>
+</td>
+</tr>
+</table>
+
 <br>
 
-## Tech stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="30" align="center" alt="Gear"/> Tech stack
 
 | | |
 |:--|:--|
@@ -56,7 +74,7 @@ I enjoy developing full-stack applications, designing responsive interfaces, bui
 
 <br>
 
-## Featured projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" align="center" alt="Rocket"/> Featured projects
 
 <table>
 <tr>
@@ -95,7 +113,7 @@ An AI-powered resume screening platform that compares candidates with job descri
 
 <br>
 
-## GitHub activity
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="30" align="center" alt="Computer"/> GitHub activity
 
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=abhinaybhuvanesh&background=0D1117&stroke=30363D&ring=14B8A6&fire=14B8A6&currStreakNum=F0F6FC&currStreakLabel=14B8A6&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E&border_radius=10" alt="GitHub streak"/>
@@ -109,6 +127,17 @@ An AI-powered resume screening platform that compares candidates with job descri
 
 <br>
 
-## Let's connect
+<div align="center">
 
-📧 [abhinaybhuvanesh01@gmail.com](mailto:abhinaybhuvanesh01@gmail.com) &nbsp;·&nbsp; 💼 [linkedin.com/in/abhinaybhuvanesh](https://linkedin.com/in/abhinaybhuvanesh)
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="44" alt="Handshake"/>
+
+### Let's build something together
+
+Open to internships, collaborations, and interesting projects.
+
+<a href="mailto:abhinaybhuvanesh01@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
+<a href="https://linkedin.com/in/abhinaybhuvanesh"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=14B8A6" alt="LinkedIn"/></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&section=footer&reversal=true&height=140&color=0:14B8A6,40:0F766E,100:0F172A&animation=fadeIn" alt=""/>
+
+</div>
