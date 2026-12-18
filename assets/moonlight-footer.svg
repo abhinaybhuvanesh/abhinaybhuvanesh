@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<title>Moonlight mountain footer</title>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111827"/><stop offset=".55" stop-color="#090d14"/><stop offset="1" stop-color="#020306"/></linearGradient>
+ <linearGradient id="ridge"><stop stop-color="#64748b"/><stop offset=".5" stop-color="#e2e8f0"/><stop offset="1" stop-color="#475569"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#fff"/><stop offset="1" stop-color="#64748b"/></radialGradient>
+ <style>.mist{animation:mist 12s ease-in-out infinite alternate}@keyframes mist{to{transform:translateX(24px);opacity:.2}}</style>
+</defs>
+<rect width="1200" height="230" rx="22" fill="url(#bg)"/>
+<circle cx="980" cy="70" r="43" fill="url(#moon)" opacity=".82"/>
+<circle cx="980" cy="70" r="52" fill="none" stroke="#cbd5e1" stroke-opacity=".25"/>
+<path class="mist" d="M0 146Q180 100 360 150T720 142T1200 126" fill="none" stroke="#94a3b8" stroke-opacity=".28" stroke-width="12"/>
+<path d="M0 194L150 120L220 162L350 87L455 171L590 104L720 173L865 96L990 171L1090 113L1200 178V230H0Z" fill="#111827"/>
+<path d="M0 194L150 120L220 162L350 87L455 171L590 104L720 173L865 96L990 171L1090 113L1200 178" fill="none" stroke="url(#ridge)" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M0 215L185 159L285 198L450 140L560 199L730 144L870 204L1030 150L1200 206V230H0Z" fill="#030508"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+ <text x="600" y="62" fill="#cbd5e1" font-size="12" letter-spacing="5">END OF TRANSMISSION</text>
+ <text x="600" y="98" fill="#f8fafc" font-size="24" font-weight="600" letter-spacing="2">KEEP BUILDING. KEEP EXPLORING.</text>
+ <text x="600" y="128" fill="#94a3b8" font-size="11" letter-spacing="3">ABHINAY BHUVANESH  ·  FULL-STACK DEVELOPER</text>
+</g>
+</svg>
