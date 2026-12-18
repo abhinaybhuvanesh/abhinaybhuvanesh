@@ -1,1 +1,97 @@
-<div align="center"> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=205&color=0:52525B,50:71717A,100:A3A3A3&text=ABHINAY%20BHUVANESH&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20MERN%20%E2%80%A2%20Cloud&descAlignY=61&descSize=17"/> <br> <a href="https://linkedin.com/in/abhinaybhuvanesh"> <img src="https://img.shields.io/badge/LinkedIn-374151?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="mailto:abhinaybhuvanesh01@gmail.com"> <img src="https://img.shields.io/badge/Email-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/> </a> </div> About me <img align="right" width="420" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/> <h3>Full-Stack Developer</h3> <p> Computer Science undergraduate at <strong>KL University</strong> focused on building useful and production-ready software. </p> <p> I work across the complete development lifecycle—from designing responsive interfaces and REST APIs to authentication, databases, and deployment. </p> <p> <img src="https://img.shields.io/badge/CURRENT_FOCUS-Java_%26_DSA-111827?style=for-the-badge&labelColor=4B5563&logo=openjdk&logoColor=F89820" alt="Current focus: Java and DSA"/> <br/> <img src="https://img.shields.io/badge/BUILDING-Full--Stack_Applications-111827?style=for-the-badge&labelColor=4B5563&logo=react&logoColor=61DAFB" alt="Building full-stack applications"/> <br/> <img src="https://img.shields.io/badge/LEARNING-Backend_%26_System_Design-111827?style=for-the-badge&labelColor=4B5563&logo=nodedotjs&logoColor=5FA04E" alt="Learning backend and system design"/> <br/> <img src="https://img.shields.io/badge/EXPLORING-Deployment_%26_Cloud-111827?style=for-the-badge&labelColor=4B5563&logo=vercel&logoColor=white" alt="Exploring deployment and cloud"/> </p> <br clear="right"/> ## Tech stack <div align="center"> <img src="https://skillicons.dev/icons?i=java,c,js,html,css,react,vite,nodejs,express,mongodb,mysql,git,github&perline=13&theme=dark" alt="Technology stack"/> </div> ## Featured projects <table> <tr> <td width="50%" valign="top"> <a href="https://swiftbyte-url.vercel.app/"> <img width="100%" src="./assets/swiftbyte.png" alt="SwiftByte project screenshot"/> </a> <h3 align="center">SwiftByte</h3> A URL shortening and analytics platform with secure authentication, custom aliases, password-protected links, QR codes, and click analytics. <div align="center"> React · Node.js · Express · MongoDB JWT · bcrypt · QR Code · Vercel <br><br> <a href="https://swiftbyte-url.vercel.app/"> <img src="https://img.shields.io/badge/Live_Demo-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="SwiftByte live demo"/> </a> <a href="https://github.com/abhinaybhuvanesh/url-platform"> <img src="https://img.shields.io/badge/Source_Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="SwiftByte source code"/> </a> </div> </td> <td width="50%" valign="top"> <a href="https://hiresense-resume-analysis.vercel.app/"> <img width="100%" src="./assets/hiresense.png" alt="HireSense AI project screenshot"/> </a> <h3 align="center">HireSense AI</h3> An AI-powered resume screening platform that compares candidates with job descriptions, identifies skill gaps, generates ATS scores, and ranks applicants. <div align="center"> React · Vite · Node.js · Express Gemini API · Multer · PDF-Parse · Vercel <br><br> <a href="https://hiresense-resume-analysis.vercel.app/"> <img src="https://img.shields.io/badge/Live_Demo-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="HireSense live demo"/> </a> <a href="https://github.com/abhinaybhuvanesh/HireSense-AI"> <img src="https://img.shields.io/badge/Source_Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="HireSense source code"/> </a> </div> </td> </tr> </table> ## GitHub activity <div align="center"> <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhinaybhuvanesh&theme=github_dark" alt="Abhinay Bhuvanesh GitHub activity" /> <br><br> <img width="70%" src="https://streak-stats.demolab.com/?user=abhinaybhuvanesh&theme=dark&hide_border=true" alt="Abhinay Bhuvanesh GitHub streak" /> <br><br> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:A3A3A3,50:71717A,100:52525B"/> </div>
+<div align="center"><img src="./assets/hero.svg" width="100%" alt="Abhinay Bhuvanesh — Full-Stack Developer"/>
+<a href="https://github.com/abhinaybhuvanesh">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://linkedin.com/in/abhinaybhuvanesh">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:abhinaybhuvanesh01@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20touch-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+</a>
+
+
+<sub>ENGINEERING THE WEB · ONE THOUGHTFUL BUILD AT A TIME</sub>
+</div> 01 — ABOUT
+<table>
+<tr>
+<td width="62%" valign="top">I build things for the web.
+I'm a Computer Science undergraduate at KL University, passionate about building useful, scalable, and production-ready software.
+
+I enjoy developing full-stack applications, designing responsive interfaces, building REST APIs, implementing authentication systems, working with databases, and deploying applications.
+
+Currently strengthening my Java and Data Structures & Algorithms skills while exploring backend engineering, system design, cloud, and deployment.
+</td>
+<td width="38%" valign="top"><img src="./assets/orbit.svg" width="100%" alt="Animated orbiting code and technology illustration"/></td>
+</tr>
+</table>CURRENT TRAJECTORY
+NOW	NEXT
+Focus · Java & DSA	Explore · Cloud & deployment
+Building · Full-stack applications	Learning · Backend & system design
+ 02 — TECHNOLOGY
+<div align="center"><img src="https://skillicons.dev/icons?i=java,c,js,html,css,react,vite,nodejs,express,mongodb,mysql,git,github,vercel&theme=dark&perline=7" alt="Java, C, JavaScript, HTML, CSS, React, Vite, Node.js, Express, MongoDB, MySQL, Git, GitHub and Vercel"/></div><table>
+<tr>
+<td width="50%" valign="top">01 / PROGRAMMING
+
+Java · C · JavaScript
+
+02 / FRONTEND
+
+HTML5 · CSS3 · React · Vite
+</td>
+<td width="50%" valign="top">
+03 / BACKEND
+
+Node.js · Express.js · REST APIs
+
+04 / DATA & TOOLS
+
+MongoDB · MySQL · Git · GitHub · Vercel
+</td>
+</tr>
+</table> 03 — SELECTED PROJECTS
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://swiftbyte-url.vercel.app/">
+  <img src="./assets/swiftbyte.png" width="100%" alt="SwiftByte project screenshot"/>
+</a>SwiftByte
+<sub>URL SHORTENING / ANALYTICS</sub>
+
+A URL shortening and analytics platform with secure authentication, custom aliases, password-protected links, QR codes, and click analytics.
+
+React Node.js Express MongoDB JWT bcrypt QR Code Vercel
+
+↗ LIVE DEMO · SOURCE CODE
+</td>
+<td width="50%" valign="top"><a href="https://hiresense-resume-analysis.vercel.app/">
+  <img src="./assets/hiresense.png" width="100%" alt="HireSense AI project screenshot"/>
+</a>HireSense AI
+<sub>AI / RESUME SCREENING</sub>
+
+An AI-powered resume screening platform that compares candidates with job descriptions, identifies skill gaps, generates ATS scores, and ranks applicants.
+
+React Vite Node.js Express Gemini API Multer PDF-Parse Vercel
+
+↗ LIVE DEMO · SOURCE CODE
+</td>
+</tr>
+</table> 04 — GITHUB ACTIVITY
+<div align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhinaybhuvanesh&theme=github_dark" alt="GitHub profile contribution summary"/>
+
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhinaybhuvanesh&theme=github_dark" alt="GitHub statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhinaybhuvanesh&theme=github_dark" alt="Most used commit languages"/>
+
+
+<img width="85%" src="https://streak-stats.demolab.com?user=abhinaybhuvanesh&theme=github-dark-blue&hide_border=true&background=08090D&ring=3B82F6&fire=8B5CF6&currStreakLabel=F8FAFC" alt="GitHub contribution streak"/></div><div align="center"><img src="./assets/footer.svg" width="100%" alt="Abstract blue and violet closing visual"/>LET'S BUILD SOMETHING MEANINGFUL.
+Full-Stack Developer · Java · MERN · Cloud
+
+<a href="https://github.com/abhinaybhuvanesh">GITHUB</a>
+  /  
+<a href="https://linkedin.com/in/abhinaybhuvanesh">LINKEDIN</a>
+  /  
+<a href="mailto:abhinaybhuvanesh01@gmail.com">EMAIL</a>
+
+<sub>Curiosity in the process. Craft in the details.</sub>
+</div>
